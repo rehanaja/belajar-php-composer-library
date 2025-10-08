@@ -1,0 +1,19 @@
+{
+    "name": "muhamadraihan/belajar-php-composer-hello",
+    "description": "belajar php composer hello library",
+    "type": "library",
+    "authors": [
+        {
+            "name": "rehanaja",
+            "email": "muhamadraihan1611@gmail.com"
+        }
+    ],
+    "require": {
+      "php" : ">=8.0"
+    },
+    "autoload": {
+      "psr-4": {
+        "MuhamadRaihan\\Belajar\\": "src/"
+      }
+    }
+}
